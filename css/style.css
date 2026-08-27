@@ -1,0 +1,13 @@
+body {
+    background: rgb(15, 15, 15);
+    color: white;
+    font-family: Arial;
+    font-size: 18px;
+}
+
+footer {
+    color: rgba(255, 255, 255, .6);
+    font-family: Arial;
+    font-size: 14px;
+    text-align: center;
+}
