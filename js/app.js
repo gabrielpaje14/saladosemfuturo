@@ -1,0 +1,1 @@
+document.querySelectorAll('a').forEach(link => link.target = '_blank');
